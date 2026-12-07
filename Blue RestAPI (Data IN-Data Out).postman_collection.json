@@ -420,7 +420,7 @@
               "name": "Relations",
               "item": [
                 {
-                  "name": "Get relation datasource record",
+                  "name": "Delete relation datasource record",
                   "request": {
                     "method": "DELETE",
                     "header": [
