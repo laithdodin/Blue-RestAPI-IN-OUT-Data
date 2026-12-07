@@ -1,0 +1,1625 @@
+{
+  "info": {
+    "_postman_id": "b5c32cb7-c456-4d15-9f37-52ddf60af06f",
+    "name": "Blue RestAPI (Data IN/Data Out)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "10771419"
+  },
+  "item": [
+    {
+      "name": "Data IN",
+      "item": [
+        {
+          "name": "Individual Records",
+          "item": [
+            {
+              "name": "Users",
+              "item": [
+                {
+                  "name": "Get user record for given use id",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/users/:UserID",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "users",
+                        ":UserID"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data14"
+                        },
+                        {
+                          "key": "UserID",
+                          "value": "70088"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Add / update user datasource record",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json-patch+json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n    \"fields\": [\r\n        {\r\n            \"field_name\": \"UserID\",\r\n            \"field_value\": \"70088\"\r\n        },\r\n        {\r\n            \"field_name\": \"FirstName\",\r\n            \"field_value\": \"Scott\"\r\n        },\r\n        {\r\n            \"field_name\": \"LastName\",\r\n            \"field_value\": \"Abraham\"\r\n        },\r\n        {\r\n            \"field_name\": \"FullEmail\",\r\n            \"field_value\": null\r\n        },\r\n        {\r\n            \"field_name\": \"FullCell\",\r\n            \"field_value\": null\r\n        },\r\n        {\r\n            \"field_name\": \"SmsOptin\",\r\n            \"field_value\": null\r\n        },\r\n        {\r\n            \"field_name\": \"PreferredLanguage\",\r\n            \"field_value\": null\r\n        },\r\n        {\r\n            \"field_name\": \"Role\",\r\n            \"field_value\": \"3\"\r\n        },\r\n        {\r\n            \"field_name\": \"DataSourceRole\",\r\n            \"field_value\": \"\"\r\n        },\r\n        {\r\n            \"field_name\": \"ShowUnsavedChangesDialog\",\r\n            \"field_value\": \"True\"\r\n        },\r\n        {\r\n            \"field_name\": \"Gender\",\r\n            \"field_value\": \"Male\"\r\n        },\r\n        {\r\n            \"field_name\": \"Grade\",\r\n            \"field_value\": \"11\"\r\n        },\r\n        {\r\n            \"field_name\": \"Major\",\r\n            \"field_value\": \"Humanities\"\r\n        },\r\n        {\r\n            \"field_name\": \"GPA\",\r\n            \"field_value\": \"1.28\"\r\n        },\r\n        {\r\n            \"field_name\": \"GPA_Range\",\r\n            \"field_value\": \"1.00-1.99\"\r\n        },\r\n        {\r\n            \"field_name\": \"Status_1\",\r\n            \"field_value\": \"Local\"\r\n        },\r\n        {\r\n            \"field_name\": \"LMSUserID\",\r\n            \"field_value\": \"70088\"\r\n        },\r\n        {\r\n            \"field_name\": \"MobileNo\",\r\n            \"field_value\": \"786960520\"\r\n        }\r\n    ]\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/users",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "users"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data14"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Patch user datasource record for given user ID",
+                  "request": {
+                    "method": "PATCH",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json-patch+json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n    \"fields\": [\r\n        {\r\n            \"field_name\": \"UserID\",\r\n            \"field_value\": \"70088\"\r\n        },\r\n        {\r\n            \"field_name\": \"FirstName\",\r\n            \"field_value\": \"Scott\"\r\n        },\r\n        {\r\n            \"field_name\": \"LastName\",\r\n            \"field_value\": \"Abraham\"\r\n        },\r\n        {\r\n            \"field_name\": \"FullEmail\",\r\n            \"field_value\": \"test@test.com\"\r\n        },\r\n        {\r\n            \"field_name\": \"FullCell\",\r\n            \"field_value\": null\r\n        },\r\n        {\r\n            \"field_name\": \"SmsOptin\",\r\n            \"field_value\": null\r\n        },\r\n        {\r\n            \"field_name\": \"PreferredLanguage\",\r\n            \"field_value\": null\r\n        },\r\n        {\r\n            \"field_name\": \"Role\",\r\n            \"field_value\": \"3\"\r\n        },\r\n        {\r\n            \"field_name\": \"DataSourceRole\",\r\n            \"field_value\": \"\"\r\n        },\r\n        {\r\n            \"field_name\": \"ShowUnsavedChangesDialog\",\r\n            \"field_value\": \"True\"\r\n        },\r\n        {\r\n            \"field_name\": \"Gender\",\r\n            \"field_value\": \"Male\"\r\n        },\r\n        {\r\n            \"field_name\": \"Grade\",\r\n            \"field_value\": \"12\"\r\n        },\r\n        {\r\n            \"field_name\": \"Major\",\r\n            \"field_value\": \"Humanities\"\r\n        },\r\n        {\r\n            \"field_name\": \"GPA\",\r\n            \"field_value\": \"1.28\"\r\n        },\r\n        {\r\n            \"field_name\": \"GPA_Range\",\r\n            \"field_value\": \"1.00-1.99\"\r\n        },\r\n        {\r\n            \"field_name\": \"Status_1\",\r\n            \"field_value\": \"Local\"\r\n        },\r\n        {\r\n            \"field_name\": \"LMSUserID\",\r\n            \"field_value\": \"70088\"\r\n        },\r\n        {\r\n            \"field_name\": \"MobileNo\",\r\n            \"field_value\": \"786960520\"\r\n        }\r\n    ]\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/users/:UserID",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "users",
+                        ":UserID"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data14"
+                        },
+                        {
+                          "key": "UserID",
+                          "value": "70088"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Delete user record for given use id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/users/:UserID",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "users",
+                        ":UserID"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data14"
+                        },
+                        {
+                          "key": "UserID",
+                          "value": "70088"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "Objects",
+              "item": [
+                {
+                  "name": "Get object datasource record for given object ID",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/objects/:ObjectID",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "objects",
+                        ":ObjectID"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data13"
+                        },
+                        {
+                          "key": "ObjectID",
+                          "value": "CS_Eng_A"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Add/update object datasource record",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json-patch+json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n    \"fields\": [\r\n        {\r\n            \"field_name\": \"ObjectID\",\r\n            \"field_value\": \"CS_Eng_A\"\r\n        },\r\n        {\r\n            \"field_name\": \"Name\",\r\n            \"field_value\": \"CS_Eng_A: English  for Computer Science\"\r\n        },\r\n        {\r\n            \"field_name\": \"StartDatenew\",\r\n            \"field_value\": \"09/17/2017 00:00:00\"\r\n        },\r\n        {\r\n            \"field_name\": \"EndDatenew\",\r\n            \"field_value\": \"10/17/2017 00:00:00\"\r\n        },\r\n        {\r\n            \"field_name\": \"Campus\",\r\n            \"field_value\": \"Cairns\"\r\n        },\r\n        {\r\n            \"field_name\": \"Delivery\",\r\n            \"field_value\": \"In Class\"\r\n        },\r\n        {\r\n            \"field_name\": \"Year\",\r\n            \"field_value\": \"2017\"\r\n        },\r\n        {\r\n            \"field_name\": \"Term\",\r\n            \"field_value\": \"Fall\"\r\n        },\r\n        {\r\n            \"field_name\": \"LMSCourseID\",\r\n            \"field_value\": \"CS_Eng_A\"\r\n        },\r\n        {\r\n            \"field_name\": \"Department\",\r\n            \"field_value\": \"Computer Science\"\r\n        },\r\n        {\r\n            \"field_name\": \"Program\",\r\n            \"field_value\": \"Science\"\r\n        },\r\n        {\r\n            \"field_name\": \"Faculty\",\r\n            \"field_value\": \"Engineering & Computer Science\"\r\n        },\r\n        {\r\n            \"field_name\": \"Size\",\r\n            \"field_value\": \"15-30\"\r\n        },\r\n        {\r\n            \"field_name\": \"Enrollment_Count\",\r\n            \"field_value\": \"34\"\r\n        },\r\n        {\r\n            \"field_name\": \"Cross__List_ID\",\r\n            \"field_value\": \"Eng101\"\r\n        },\r\n        {\r\n            \"field_name\": \"Cross_List_Name\",\r\n            \"field_value\": \"Eng 101: English 101\"\r\n        },\r\n        {\r\n            \"field_name\": \"Is_Prime\",\r\n            \"field_value\": \"\"\r\n        },\r\n        {\r\n            \"field_name\": \"LMSDisplayName\",\r\n            \"field_value\": \"26-10-2026 09:00 AM\"\r\n        },\r\n        {\r\n            \"field_name\": \"MoodleID\",\r\n            \"field_value\": \"TestByLaithC\"\r\n        }\r\n    ]\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/objects",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "objects"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data13"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Patch object datasource record for given object ID",
+                  "request": {
+                    "method": "PATCH",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json-patch+json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n    \"fields\": [\r\n        {\r\n            \"field_name\": \"ObjectID\",\r\n            \"field_value\": \"CS_Eng_A\"\r\n        },\r\n        {\r\n            \"field_name\": \"Name\",\r\n            \"field_value\": \"CS_Eng_A: English  for Computer Science\"\r\n        },\r\n        {\r\n            \"field_name\": \"StartDatenew\",\r\n            \"field_value\": \"09/17/2027 00:00:00\"\r\n        },\r\n        {\r\n            \"field_name\": \"EndDatenew\",\r\n            \"field_value\": \"10/17/2027 00:00:00\"\r\n        },\r\n        {\r\n            \"field_name\": \"Campus\",\r\n            \"field_value\": \"Cairns\"\r\n        },\r\n        {\r\n            \"field_name\": \"Delivery\",\r\n            \"field_value\": \"In Class\"\r\n        },\r\n        {\r\n            \"field_name\": \"Year\",\r\n            \"field_value\": \"2017\"\r\n        },\r\n        {\r\n            \"field_name\": \"Term\",\r\n            \"field_value\": \"Fall\"\r\n        },\r\n        {\r\n            \"field_name\": \"LMSCourseID\",\r\n            \"field_value\": \"CS_Eng_A\"\r\n        },\r\n        {\r\n            \"field_name\": \"Department\",\r\n            \"field_value\": \"Computer Science\"\r\n        },\r\n        {\r\n            \"field_name\": \"Program\",\r\n            \"field_value\": \"Science\"\r\n        },\r\n        {\r\n            \"field_name\": \"Faculty\",\r\n            \"field_value\": \"Engineering & Computer Science\"\r\n        },\r\n        {\r\n            \"field_name\": \"Size\",\r\n            \"field_value\": \"15-30\"\r\n        },\r\n        {\r\n            \"field_name\": \"Enrollment_Count\",\r\n            \"field_value\": \"34\"\r\n        },\r\n        {\r\n            \"field_name\": \"Cross__List_ID\",\r\n            \"field_value\": \"Eng101\"\r\n        },\r\n        {\r\n            \"field_name\": \"Cross_List_Name\",\r\n            \"field_value\": \"Eng 101: English 101\"\r\n        },\r\n        {\r\n            \"field_name\": \"Is_Prime\",\r\n            \"field_value\": \"\"\r\n        },\r\n        {\r\n            \"field_name\": \"LMSDisplayName\",\r\n            \"field_value\": \"26-10-2026 09:00 AM\"\r\n        },\r\n        {\r\n            \"field_name\": \"MoodleID\",\r\n            \"field_value\": \"TestByLaithC\"\r\n        }\r\n    ]\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/objects/:ObjectID",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "objects",
+                        ":ObjectID"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data13"
+                        },
+                        {
+                          "key": "ObjectID",
+                          "value": "CS_Eng_A"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Delete object datasource record for given object ID",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/objects/:ObjectID",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "objects",
+                        ":ObjectID"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data13"
+                        },
+                        {
+                          "key": "ObjectID",
+                          "value": "CS_Eng_A"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "Relations",
+              "item": [
+                {
+                  "name": "Get relation datasource record",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/relations/:Source/:Target/:TargetType",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "relations",
+                        ":Source",
+                        ":Target",
+                        ":TargetType"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data16"
+                        },
+                        {
+                          "key": "Source",
+                          "value": "CS_Eng_A"
+                        },
+                        {
+                          "key": "Target",
+                          "value": "80477"
+                        },
+                        {
+                          "key": "TargetType",
+                          "value": "NULL"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Add/update relation datasource record",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json-patch+json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n    \"fields\": [\r\n        {\r\n            \"field_name\": \"Source\",\r\n            \"field_value\": \"CS_Eng_A\"\r\n        },\r\n        {\r\n            \"field_name\": \"Target\",\r\n            \"field_value\": \"80477\"\r\n        }\r\n    ]\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/relations",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "relations"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data16"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Patch relation datasource record",
+                  "request": {
+                    "method": "PATCH",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json-patch+json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n    \"fields\": [\r\n        {\r\n            \"field_name\": \"Source\",\r\n            \"field_value\": \"CS_Eng_A\"\r\n        },\r\n        {\r\n            \"field_name\": \"Target\",\r\n            \"field_value\": \"80477\"\r\n        }\r\n    ]\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/relations/:Source/:Target/:TargetType",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "relations",
+                        ":Source",
+                        ":Target",
+                        ":TargetType"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data16"
+                        },
+                        {
+                          "key": "Source",
+                          "value": "CS_Eng_A"
+                        },
+                        {
+                          "key": "Target",
+                          "value": "80477"
+                        },
+                        {
+                          "key": "TargetType",
+                          "value": "NULL"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Get relation datasource record",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID/relations/:Source/:Target/:TargetType",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        ":DataSourceID",
+                        "relations",
+                        ":Source",
+                        ":Target",
+                        ":TargetType"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourceID",
+                          "value": "Data16"
+                        },
+                        {
+                          "key": "Source",
+                          "value": "CS_Eng_A"
+                        },
+                        {
+                          "key": "Target",
+                          "value": "80502"
+                        },
+                        {
+                          "key": "TargetType",
+                          "value": "NULL"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bulk Import",
+          "item": [
+            {
+              "name": "Transaction",
+              "item": [
+                {
+                  "name": "Register a bulk request",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "type": "text/javascript",
+                        "exec": [
+                          "let response = pm.response.text();",
+                          "",
+                          "let transactionId = response.match(/\"transaction_id\"\\s*:\\s*(\\d+)/);",
+                          "",
+                          "if (transactionId) {",
+                          "    pm.collectionVariables.set(\"ImportTransactionId\", transactionId[1]);",
+                          "    console.log(\"Transaction ID:\", transactionId[1]);",
+                          "} else {",
+                          "    console.error(\"Transaction ID not found.\");",
+                          "}"
+                        ]
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json-patch+json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n  \"datasource_id\": \"Data16\"\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/bulk/transactions",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        "bulk",
+                        "transactions"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Get bulk import transaction",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/bulk/transactions/:TransactionId",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        "bulk",
+                        "transactions",
+                        ":TransactionId"
+                      ],
+                      "variable": [
+                        {
+                          "key": "TransactionId",
+                          "value": "{{ImportTransactionId}}"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Delete transaction",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/bulk/transactions/:TransactionId",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        "bulk",
+                        "transactions",
+                        ":TransactionId"
+                      ],
+                      "variable": [
+                        {
+                          "key": "TransactionId",
+                          "value": "{{ImportTransactionId}}"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "Upload",
+              "item": [
+                {
+                  "name": "Upload data for import transaction",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json-patch+json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n   \"data_block_name\":\"laithcoursestudents\",\r\n   \"data\":[\r\n      {\r\n         \"fields\":[\r\n            {\r\n               \"field_name\":\"CourseID\",\r\n               \"field_value\":\"CS_Eng_A\"\r\n            },\r\n            {\r\n               \"field_name\":\"StudentID\",\r\n               \"field_value\":\"80502\"\r\n            }\r\n         ]\r\n      },\r\n      {\r\n         \"fields\":[\r\n            {\r\n               \"field_name\":\"CourseID\",\r\n               \"field_value\":\"CS_Eng_A\"\r\n            },\r\n            {\r\n               \"field_name\":\"StudentID\",\r\n               \"field_value\":\"80433\"\r\n            }\r\n         ]\r\n      },\r\n      {\r\n         \"fields\":[\r\n            {\r\n               \"field_name\":\"CourseID\",\r\n               \"field_value\":\"CS_Eng_A\"\r\n            },\r\n            {\r\n               \"field_name\":\"StudentID\",\r\n               \"field_value\":\"80382\"\r\n            }\r\n         ]\r\n      },\r\n      {\r\n         \"fields\":[\r\n            {\r\n               \"field_name\":\"CourseID\",\r\n               \"field_value\":\"CS_Eng_A\"\r\n            },\r\n            {\r\n               \"field_name\":\"StudentID\",\r\n               \"field_value\":\"80330\"\r\n            }\r\n         ]\r\n      }\r\n   ]\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/bulk/:TransactionID/upload",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        "bulk",
+                        ":TransactionID",
+                        "upload"
+                      ],
+                      "variable": [
+                        {
+                          "key": "TransactionID",
+                          "value": "{{ImportTransactionId}}"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Initiate the import process",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/bulk/:TransactionID/import",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        "bulk",
+                        ":TransactionID",
+                        "import"
+                      ],
+                      "variable": [
+                        {
+                          "key": "TransactionID",
+                          "value": "{{ImportTransactionId}}"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "Schemas",
+              "item": [
+                {
+                  "name": "Get list of datasources schema",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/bulk/schemas",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        "bulk",
+                        "schemas"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Get a datasources schema with all field details",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{AuthAccessToken}}"
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/bulk/schemas/:DataSourecID",
+                      "protocol": "https",
+                      "host": [
+                        "{{BlueSubDomain}}-api-bc",
+                        "bluera",
+                        "com"
+                      ],
+                      "path": [
+                        "api",
+                        "{{APIVersion}}",
+                        "datasources",
+                        "bulk",
+                        "schemas",
+                        ":DataSourecID"
+                      ],
+                      "variable": [
+                        {
+                          "key": "DataSourecID",
+                          "value": "Data16"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Get list of datasources with all fields",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{AuthAccessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources",
+              "protocol": "https",
+              "host": [
+                "{{BlueSubDomain}}-api-bc",
+                "bluera",
+                "com"
+              ],
+              "path": [
+                "api",
+                "{{APIVersion}}",
+                "datasources"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get datasources with all fields",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{AuthAccessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/datasources/:DataSourceID",
+              "protocol": "https",
+              "host": [
+                "{{BlueSubDomain}}-api-bc",
+                "bluera",
+                "com"
+              ],
+              "path": [
+                "api",
+                "{{APIVersion}}",
+                "datasources",
+                ":DataSourceID"
+              ],
+              "variable": [
+                {
+                  "key": "DataSourceID",
+                  "value": "Data16"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Data OUT",
+      "item": [
+        {
+          "name": "Export Responses",
+          "item": [
+            {
+              "name": "Register export jobs",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "let response = pm.response.json();",
+                      "pm.collectionVariables.set(\"ExportJobId\",pm.response.json().export_job_id);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{AuthAccessToken}}"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json-patch+json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"project_id\": \"b006676e-227d-47a3-a042-75a9b0edc68c\",\r\n  \"use_question_identifier\": true,\r\n  \"response_type\": \"captions\",\r\n  \"date_format\": \"dd/MM/yy HH:mm\",\r\n  \"language\": \"en-US\",\r\n  \"separate_subject_types_into_files\": true,\r\n  \"include_administrative_statuses\": true,\r\n  \"include_personalized_question\": true,\r\n  \"include_question_bank_responses\": true,\r\n  \"question_filters\": [\r\n    \"\"\r\n  ],\r\n  \"fill_out_from_date\": \"\",\r\n  \"fill_out_to_date\": \"\",\r\n  \"included_demographic\": [\r\n    \"all\"\r\n  ],\r\n  \"export_format\": \"csv\",\r\n  \"csv_separator\": \"comma\",\r\n  \"included_analytics\": [\r\n    \"\"\r\n  ],\r\n  \"export_schema_type\": \"wide_submission_level\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/response-export-jobs",
+                  "protocol": "https",
+                  "host": [
+                    "{{BlueSubDomain}}-api-bc",
+                    "bluera",
+                    "com"
+                  ],
+                  "path": [
+                    "api",
+                    "{{APIVersion}}",
+                    "dataout",
+                    "response-export-jobs"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Retrieve the data from the export jobs",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": " */*"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{AuthAccessToken}}"
+                  }
+                ],
+                "url": {
+                  "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/response-export-jobs/:ExportJobId/data?items_per_page=10&page_number=1&file_name=primary",
+                  "protocol": "https",
+                  "host": [
+                    "{{BlueSubDomain}}-api-bc",
+                    "bluera",
+                    "com"
+                  ],
+                  "path": [
+                    "api",
+                    "{{APIVersion}}",
+                    "dataout",
+                    "response-export-jobs",
+                    ":ExportJobId",
+                    "data"
+                  ],
+                  "query": [
+                    {
+                      "key": "items_per_page",
+                      "value": "10"
+                    },
+                    {
+                      "key": "page_number",
+                      "value": "1"
+                    },
+                    {
+                      "key": "file_name",
+                      "value": "primary",
+                      "description": "primary/secondary"
+                    }
+                  ],
+                  "variable": [
+                    {
+                      "key": "ExportJobId",
+                      "value": "{{ExportJobId}}"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Retry failed export job",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{AuthAccessToken}}"
+                  }
+                ],
+                "url": {
+                  "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/response-export-jobs/:ExportJobId/retry",
+                  "protocol": "https",
+                  "host": [
+                    "{{BlueSubDomain}}-api-bc",
+                    "bluera",
+                    "com"
+                  ],
+                  "path": [
+                    "api",
+                    "{{APIVersion}}",
+                    "dataout",
+                    "response-export-jobs",
+                    ":ExportJobId",
+                    "retry"
+                  ],
+                  "variable": [
+                    {
+                      "key": "ExportJobId",
+                      "value": "{{ExportJobId}}"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Get the export job",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{AuthAccessToken}}"
+                  }
+                ],
+                "url": {
+                  "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/response-export-jobs?project_id=b006676e-227d-47a3-a042-75a9b0edc68c",
+                  "protocol": "https",
+                  "host": [
+                    "{{BlueSubDomain}}-api-bc",
+                    "bluera",
+                    "com"
+                  ],
+                  "path": [
+                    "api",
+                    "{{APIVersion}}",
+                    "dataout",
+                    "response-export-jobs"
+                  ],
+                  "query": [
+                    {
+                      "key": "project_id",
+                      "value": "b006676e-227d-47a3-a042-75a9b0edc68c"
+                    },
+                    {
+                      "key": "status",
+                      "value": "pending",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Delete the export job",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{AuthAccessToken}}"
+                  }
+                ],
+                "url": {
+                  "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/response-export-jobs?export_job_id={{ExportJobId}}",
+                  "protocol": "https",
+                  "host": [
+                    "{{BlueSubDomain}}-api-bc",
+                    "bluera",
+                    "com"
+                  ],
+                  "path": [
+                    "api",
+                    "{{APIVersion}}",
+                    "dataout",
+                    "response-export-jobs"
+                  ],
+                  "query": [
+                    {
+                      "key": "export_job_id",
+                      "value": "{{ExportJobId}}"
+                    },
+                    {
+                      "key": "status",
+                      "value": "pending",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Get the export job with logs",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{AuthAccessToken}}"
+                  }
+                ],
+                "url": {
+                  "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/response-export-jobs/:ExportJobId/status",
+                  "protocol": "https",
+                  "host": [
+                    "{{BlueSubDomain}}-api-bc",
+                    "bluera",
+                    "com"
+                  ],
+                  "path": [
+                    "api",
+                    "{{APIVersion}}",
+                    "dataout",
+                    "response-export-jobs",
+                    ":ExportJobId",
+                    "status"
+                  ],
+                  "variable": [
+                    {
+                      "key": "ExportJobId",
+                      "value": "{{ExportJobId}}"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "GET All Projects Info",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{AuthAccessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/projects",
+              "protocol": "https",
+              "host": [
+                "{{BlueSubDomain}}-api-bc",
+                "bluera",
+                "com"
+              ],
+              "path": [
+                "api",
+                "{{APIVersion}}",
+                "dataout",
+                "projects"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Project details",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{AuthAccessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/projects/:PrjectID",
+              "protocol": "https",
+              "host": [
+                "{{BlueSubDomain}}-api-bc",
+                "bluera",
+                "com"
+              ],
+              "path": [
+                "api",
+                "{{APIVersion}}",
+                "dataout",
+                "projects",
+                ":PrjectID"
+              ],
+              "variable": [
+                {
+                  "key": "PrjectID",
+                  "value": "78a693a5-62aa-41f7-8f58-a323ca1f10a7"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Users list",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{AuthAccessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/users?items_per_page=100&page_number=1&user_types=3&granted_admin_access=false",
+              "protocol": "https",
+              "host": [
+                "{{BlueSubDomain}}-api-bc",
+                "bluera",
+                "com"
+              ],
+              "path": [
+                "api",
+                "{{APIVersion}}",
+                "dataout",
+                "users"
+              ],
+              "query": [
+                {
+                  "key": "items_per_page",
+                  "value": "100"
+                },
+                {
+                  "key": "page_number",
+                  "value": "1"
+                },
+                {
+                  "key": "user_types",
+                  "value": "3"
+                },
+                {
+                  "key": "granted_admin_access",
+                  "value": "false"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET User Count for each type",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{AuthAccessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "https://{{BlueSubDomain}}-api-bc.bluera.com/api/{{APIVersion}}/dataout/users/count",
+              "protocol": "https",
+              "host": [
+                "{{BlueSubDomain}}-api-bc",
+                "bluera",
+                "com"
+              ],
+              "path": [
+                "api",
+                "{{APIVersion}}",
+                "dataout",
+                "users",
+                "count"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Authentication Token",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "let response = pm.response.json();",
+              "savedData = response.access_token;",
+              "pm.collectionVariables.set(\"AuthAccessToken\",pm.response.json().access_token);"
+            ]
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "client_id",
+              "value": "{{BlueClientID}}"
+            },
+            {
+              "key": "client_secret",
+              "value": "{{BlueClientSecret}}"
+            },
+            {
+              "key": "scope",
+              "value": "{{AuthScope}}"
+            },
+            {
+              "key": "grant_type",
+              "value": "{{GrantType}}"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://{{BlueSubDomain}}-auth.bluera.com/oauth2/token",
+          "protocol": "https",
+          "host": [
+            "{{BlueSubDomain}}-auth",
+            "bluera",
+            "com"
+          ],
+          "path": [
+            "oauth2",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "BlueSubDomain",
+      "value": ""
+    },
+    {
+      "key": "BlueClientID",
+      "value": ""
+    },
+    {
+      "key": "BlueClientSecret",
+      "value": ""
+    },
+    {
+      "key": "AuthScope",
+      "value": ""
+    },
+    {
+      "key": "GrantType",
+      "value": ""
+    },
+    {
+      "key": "AuthAccessToken",
+      "value": ""
+    },
+    {
+      "key": "APIVersion",
+      "value": ""
+    },
+    {
+      "key": "ExportJobId",
+      "value": ""
+    },
+    {
+      "key": "ImportTransactionId",
+      "value": ""
+    }
+  ]
+}
